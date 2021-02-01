@@ -2,7 +2,7 @@ Secure/Multipurpose Internet Mail Extensions (S/MIME) protocol ensures message i
 
 Email encryption is now a requirement to stay compliant with many regulations including US Federal (DFARS, NIST & ITAR), GDPR, and HIPAA.
 
-![](https://www.mesign.com/file/images/email/diagram-en.png)
+![mesign](https://www.mesign.com/file/images/email/diagram-en.png)
 
- Vp Email Certificate (US$14.99/year), Publicly Trusted. 
+BUY NOW! Vp Email Certificate (US$14.99/year), Publicly Trusted. 
 https://www.mesign.com/en-us/glance/buy_publicly_trusted_email_certificate.html
